@@ -1,0 +1,58 @@
+[
+  {
+    "id": "OV001",
+    "name": "Pochampally Ikat Saree",
+    "price": 3500,
+    "category": "Pochampally",
+    "fabric": "Cotton Silk",
+    "colour": "Maroon & Gold",
+    "length": "6.3 metres",
+    "blouse": "Included",
+    "status": "available",
+    "description": "A graceful handloom-inspired design with traditional ikat character. Contact us to confirm the exact weave, finish and availability.",
+    "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=85",
+    "created": 1
+  },
+  {
+    "id": "OV002",
+    "name": "Classic Gadwal Saree",
+    "price": 4500,
+    "category": "Gadwal",
+    "fabric": "Silk Cotton",
+    "colour": "Wine & Gold",
+    "length": "6.3 metres",
+    "blouse": "Included",
+    "status": "available",
+    "description": "A classic festive look with a rich traditional palette. Ask us for additional photos and product details.",
+    "image": "https://images.unsplash.com/photo-1583391733956-6c78276477e4?auto=format&fit=crop&w=900&q=85",
+    "created": 2
+  },
+  {
+    "id": "OV003",
+    "name": "Traditional Silk Saree",
+    "price": 5200,
+    "category": "Silk Sarees",
+    "fabric": "Silk",
+    "colour": "Pink & Gold",
+    "length": "6.3 metres",
+    "blouse": "Included",
+    "status": "available",
+    "description": "A timeless saree selection for celebrations and special occasions. Please message us to confirm stock.",
+    "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=900&q=85",
+    "created": 3
+  },
+  {
+    "id": "OV004",
+    "name": "Everyday Cotton Handloom",
+    "price": 2200,
+    "category": "Cotton Sarees",
+    "fabric": "Cotton",
+    "colour": "Blue & Rust",
+    "length": "6.3 metres",
+    "blouse": "Not specified",
+    "status": "sold",
+    "description": "A comfortable traditional style. This sample listing is marked sold out.",
+    "image": "https://images.unsplash.com/photo-1610189012906-4c4b4f4a2b2d?auto=format&fit=crop&w=900&q=85",
+    "created": 4
+  }
+]
