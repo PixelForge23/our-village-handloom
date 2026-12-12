@@ -13,73 +13,154 @@
 </head>
 <body>
   <div class="announcement">HANDLOOM HERITAGE · PERSONAL SERVICE · CONTACT US ON WHATSAPP</div>
-  <header class="site-header">
+
+  <header class="site-header" id="siteHeader">
     <a class="brand" href="./" aria-label="Our Village home">
       <span class="brand-mark">OV</span>
-      <span class="brand-copy"><strong>OUR VILLAGE</strong><small>HANDLOOM COLLECTION</small></span>
+      <span class="brand-copy">
+        <strong>OUR VILLAGE</strong>
+        <small>HANDLOOM COLLECTION</small>
+      </span>
     </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
     <nav class="main-nav" id="mainNav">
-      <a href="#home">Home</a><a href="#collection">Collection</a><a href="#about">Our Story</a><a href="#contact">Contact</a>
-      <button class="nav-contact" data-whatsapp-general>WhatsApp Us</button>
+      <a href="#home">Home</a>
+      <a href="#collection">Collection</a>
+      <a href="#about">Our Story</a>
+      <a href="#contact">Contact</a>
+      <button class="nav-contact" data-whatsapp-general type="button">WhatsApp Us</button>
     </nav>
   </header>
 
   <main>
+    <!-- HERO -->
     <section class="hero" id="home">
       <div class="hero-shade"></div>
-      <div class="hero-content">
+      <div class="hero-content" data-animate>
         <span class="eyebrow light">TIMELESS WEAVES · ROOTED IN TRADITION</span>
         <h1>Elegance woven<br><em>in every thread.</em></h1>
         <p>Explore our handloom saree collection, thoughtfully brought together for moments worth remembering.</p>
-        <a class="button button-gold" href="#collection">Explore the collection <span>↗</span></a>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#collection">Explore the collection <span>↗</span></a>
+          <a class="button button-outline hero-outline" href="#about">Our story</a>
+        </div>
       </div>
-      <div class="hero-note"><span>OV</span><small>TRADITION<br>WITH GRACE</small></div>
+      <div class="hero-note" data-animate>
+        <span>OV</span>
+        <small>TRADITION<br>WITH GRACE</small>
+      </div>
     </section>
 
-    <section class="intro section-wrap">
+    <!-- INTRO -->
+    <section class="intro section-wrap" data-animate>
       <span class="eyebrow">WELCOME TO OUR VILLAGE</span>
       <h2>Tradition is always<br><em>in style.</em></h2>
       <p>Discover sarees that celebrate Indian craftsmanship, rich colours and timeless beauty. Browse the collection and speak with us directly for product details and availability.</p>
       <div class="ornament">✦ ━━━━━━━━━ ✦</div>
     </section>
 
+    <!-- COLLECTION -->
     <section class="collection section-wrap" id="collection">
-      <div class="section-heading">
-        <div><span class="eyebrow">HANDPICKED FOR YOU</span><h2>Our Collection</h2></div>
+      <div class="section-heading" data-animate>
+        <div>
+          <span class="eyebrow">HANDPICKED FOR YOU</span>
+          <h2>Our Collection</h2>
+        </div>
         <span class="collection-count" id="collectionCount">0 sarees</span>
       </div>
-      <div class="toolbar">
-        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search sarees, colours, fabric..." aria-label="Search sarees"></label>
-        <select id="categoryFilter" aria-label="Filter by category"><option value="all">All categories</option></select>
-        <select id="sortFilter" aria-label="Sort products"><option value="featured">Featured</option><option value="price-low">Price: Low to high</option><option value="price-high">Price: High to low</option><option value="newest">Newest first</option></select>
+
+      <div class="toolbar" data-animate>
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Search sarees, colours, fabric..." aria-label="Search sarees">
+        </label>
+        <select id="categoryFilter" aria-label="Filter by category">
+          <option value="all">All categories</option>
+        </select>
+        <select id="sortFilter" aria-label="Sort products">
+          <option value="featured">Featured</option>
+          <option value="price-low">Price: Low to high</option>
+          <option value="price-high">Price: High to low</option>
+          <option value="newest">Newest first</option>
+        </select>
       </div>
+
       <div class="product-grid" id="productGrid" aria-live="polite"></div>
-      <div class="empty-state hidden" id="emptyState"><span>✧</span><h3>No sarees found</h3><p>Try another search or category.</p></div>
+      <div class="empty-state hidden" id="emptyState">
+        <span>✧</span>
+        <h3>No sarees found</h3>
+        <p>Try another search or category.</p>
+      </div>
     </section>
 
+    <!-- STORY -->
     <section class="story" id="about">
       <div class="story-image" role="img" aria-label="Traditional handloom saree detail"></div>
-      <div class="story-copy"><span class="eyebrow light">THE OV PROMISE</span><h2>A love for<br><em>handloom heritage.</em></h2><p>At Our Village, we bring beautiful handloom sarees closer to you. Each listing shares the details you need to make an informed choice. Have a question about a weave, colour or availability? We are just a WhatsApp message away.</p><a class="text-link" href="#contact">Get in touch <span>→</span></a></div>
+      <div class="story-copy" data-animate>
+        <span class="eyebrow light">THE OV PROMISE</span>
+        <h2>A love for<br><em>handloom heritage.</em></h2>
+        <p>At Our Village, we bring beautiful handloom sarees closer to you. Each listing shares the details you need to make an informed choice. Have a question about a weave, colour or availability? We are just a WhatsApp message away.</p>
+        <a class="text-link" href="#contact">Get in touch <span>→</span></a>
+      </div>
     </section>
 
-    <section class="contact-section section-wrap" id="contact">
+    <!-- CONTACT -->
+    <section class="contact-section section-wrap" id="contact" data-animate>
       <span class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</span>
       <h2>Found a saree<br><em>you love?</em></h2>
       <p>Message us on WhatsApp for availability, more photos and purchase enquiries.</p>
-      <a class="button button-maroon" data-whatsapp-general>Contact Our Village on WhatsApp <span>↗</span></a>
+      <a class="button button-maroon" data-whatsapp-general href="#">Contact Our Village on WhatsApp <span>↗</span></a>
       <small class="no-checkout">A catalogue only · No online payment or checkout</small>
     </section>
   </main>
 
   <footer class="footer">
-    <a class="brand footer-brand" href="./"><span class="brand-mark">OV</span><span class="brand-copy"><strong>OUR VILLAGE</strong><small>HANDLOOM COLLECTION</small></span></a>
+    <a class="brand footer-brand" href="./">
+      <span class="brand-mark">OV</span>
+      <span class="brand-copy">
+        <strong>OUR VILLAGE</strong>
+        <small>HANDLOOM COLLECTION</small>
+      </span>
+    </a>
     <p>Celebrating the beauty of handloom.</p>
-    <div class="footer-links"><a href="#collection">Collection</a><a href="#about">Our Story</a><a href="#contact">Contact</a><a href="admin.html">Admin</a></div>
+    <div class="footer-links">
+      <a href="#collection">Collection</a>
+      <a href="#about">Our Story</a>
+      <a href="#contact">Contact</a>
+      <a href="admin.html">Admin</a>
+    </div>
     <small>© <span id="year"></span> Our Village. All rights reserved.</small>
   </footer>
 
-  <a class="floating-whatsapp" data-whatsapp-general aria-label="Chat with Our Village on WhatsApp">☏</a>
+  <a class="floating-whatsapp" data-whatsapp-general href="#" aria-label="Chat with Our Village on WhatsApp">☏</a>
+
   <script src="app.js"></script>
+  <script>
+    // Sticky header shadow
+    const header = document.getElementById('siteHeader');
+    window.addEventListener('scroll', () => {
+      header?.classList.toggle('scrolled', window.scrollY > 24);
+    }, { passive: true });
+
+    // Simple scroll-triggered fade-up (works with CSS [data-animate])
+    const animateEls = document.querySelectorAll('[data-animate]');
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      animateEls.forEach((el) => io.observe(el));
+    } else {
+      animateEls.forEach((el) => el.classList.add('is-visible'));
+    }
+
+    // Year
+    const yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
