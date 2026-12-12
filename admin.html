@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#541d2a"><title>Admin Dashboard | Our Village</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-body">
+  <header class="site-header admin-header"><a class="brand" href="./"><span class="brand-mark">OV</span><span class="brand-copy"><strong>OUR VILLAGE</strong><small>ADMIN PANEL</small></span></a><a class="back-link" href="./">View website ↗</a></header>
+  <main class="admin-main section-wrap">
+    <section class="login-card" id="loginCard">
+      <span class="eyebrow">PRIVATE AREA</span><h1>Admin sign in</h1><p>Sign in to manage your saree catalogue.</p>
+      <form id="loginForm"><label>Admin password<input type="password" id="adminPassword" required placeholder="Enter admin password"></label><button class="button button-maroon full" type="submit">Sign in</button><p class="form-message" id="loginMessage"></p></form>
+      <small class="security-note">Demo password is shown in README. Change it before publishing. This browser-only demo login is not secure for a public production website.</small>
+    </section>
+    <section id="dashboard" class="dashboard hidden">
+      <div class="dashboard-heading"><div><span class="eyebrow">OUR VILLAGE</span><h1>Product dashboard</h1><p>Manage the sarees displayed on your website.</p></div><button class="button button-outline" id="logoutBtn">Log out</button></div>
+      <div class="stats-row"><div class="stat-card"><strong id="totalStat">0</strong><span>Total sarees</span></div><div class="stat-card"><strong id="availableStat">0</strong><span>Available</span></div><div class="stat-card"><strong id="soldStat">0</strong><span>Sold out</span></div></div>
+      <div class="admin-columns">
+        <section class="admin-panel"><h2 id="formTitle">Add a saree</h2><form id="productForm">
+          <input type="hidden" id="editId">
+          <div class="form-grid">
+            <label>Product name *<input id="pName" required placeholder="e.g. Pochampally Ikat Saree"></label>
+            <label>Price (₹) *<input id="pPrice" type="number" min="0" step="1" required placeholder="3500"></label>
+            <label>Category<select id="pCategory"><option>Silk Sarees</option><option>Cotton Sarees</option><option>Pochampally</option><option>Gadwal</option><option>Uppada</option><option>Kanchipuram</option><option>Other Handlooms</option></select></label>
+            <label>Fabric<input id="pFabric" placeholder="e.g. Pure cotton"></label>
+            <label>Colour<input id="pColour" placeholder="e.g. Maroon and gold"></label>
+            <label>Length<input id="pLength" placeholder="e.g. 6.3 metres"></label>
+            <label>Blouse piece<select id="pBlouse"><option>Included</option><option>Not included</option><option>Not specified</option></select></label>
+            <label>Availability<select id="pStatus"><option value="available">Available</option><option value="sold">Sold out</option></select></label>
+          </div>
+          <label>Description<textarea id="pDescription" rows="3" placeholder="Describe the weave, work and special details..."></textarea></label>
+          <label>Product image URL<input id="pImage" type="url" placeholder="https://... or upload an image below"></label>
+          <label class="upload-label">Or choose image from your device<input id="pImageFile" type="file" accept="image/*"></label>
+          <p class="form-hint">Images selected from your device are stored in this browser. Use compressed images (under 1 MB recommended).</p>
+          <div class="form-actions"><button class="button button-maroon" type="submit" id="saveProductBtn">Save product</button><button class="button button-outline hidden" type="button" id="cancelEditBtn">Cancel edit</button></div>
+          <p class="form-message" id="productMessage"></p>
+        </form></section>
+        <section class="admin-panel"><div class="list-heading"><h2>Your sarees</h2><span id="adminProductCount">0 items</span></div><div id="adminProductList" class="admin-product-list"></div><div class="data-actions"><button class="button button-outline" id="exportBtn">Export backup</button><label class="button button-outline import-button">Import backup<input type="file" id="importFile" accept="application/json"></label></div><p class="form-hint">Keep regular backups. Products are saved in this browser's local storage in this starter version.</p></section>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
